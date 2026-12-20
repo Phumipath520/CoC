@@ -1,0 +1,16 @@
+{
+  "name": "CoC7 Investigator Companion",
+  "version": "1.1.2",
+  "manifest_version": 1,
+  "description": "CoC7 character sheets, JSON upload and Dice+ integration.",
+  "author": "Community companion",
+  "icon": "/CoC/icon.svg",
+  "action": {
+    "title": "CoC7 Investigator Companion",
+    "icon": "/CoC/icon.svg",
+    "popover": "/CoC/index.html",
+    "width": 760,
+    "height": 780
+  },
+  "background_url": "/CoC/background.html"
+}
