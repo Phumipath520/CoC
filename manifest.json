@@ -1,0 +1,16 @@
+{
+  "name": "CoC7 Investigator Companion",
+  "version": "1.1.0",
+  "manifest_version": 1,
+  "description": "Percentile investigator sheets, Dhole’s House / Foundry JSON upload and Dice+ integration.",
+  "author": "Community companion",
+  "icon": "icon.svg",
+  "action": {
+    "title": "CoC7 Investigator Companion",
+    "icon": "icon.svg",
+    "popover": "index.html",
+    "width": 760,
+    "height": 780
+  },
+  "background_url": "background.html"
+}
